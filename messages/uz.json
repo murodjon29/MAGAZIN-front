@@ -1,0 +1,13 @@
+{
+    "topHeader": {
+        "aboutUs": "Biz haqimizda",
+        "stores": "Magazinlar",
+        "paymentAndDelivery": "To'lov va yetkazib berish",
+        "orderStatus": "Buyurtma holati",
+        "returned": "Qaytarish",
+        "contacts": "Aloqa"
+    },
+    "Home": {
+        "sales-xits": "savdo hitlari" 
+    }
+}

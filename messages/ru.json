@@ -1,0 +1,13 @@
+{
+   "topHeader": {
+      "aboutUs": "О нас",
+      "stores": "Магазины",
+      "paymentAndDelivery": "Оплата и доставка",
+      "orderStatus": "Статус заказа",
+      "returned": "Возврат",
+      "contacts": "Контакты"
+   } ,
+   "Home": {
+      "sales-xits": "Хиты продаж" 
+   }
+}
